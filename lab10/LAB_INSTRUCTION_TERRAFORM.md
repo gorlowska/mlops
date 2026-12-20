@@ -1,4 +1,4 @@
-cd # Laboratory 10 - Terraform
+# Laboratory 10 - Terraform
 
 ## Introduction
 
