@@ -17,11 +17,13 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: Show run info
+       working-directory: .
        run: |
          echo "SHA: ${{ github.sha }}"
          echo "Run ID: ${{ github.run_id }}"
 
      - name: Show region
+       working-directory: .
        run: echo "Deploying to ${{ env.AWS_REGION }}"
 
      - name: Checkout code repo
